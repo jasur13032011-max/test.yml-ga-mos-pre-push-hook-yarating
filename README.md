@@ -1,0 +1,1 @@
+# test.yml-ga-mos-pre-push-hook-yarating
